@@ -1,0 +1,10 @@
+seconds,event
+30.9,long_eye_closure
+32.4,microsleep
+35.8,yawn
+37.8,long_eye_closure
+41.0,yawn
+46.0,long_eye_closure
+47.6,long_eye_closure
+62.4,yawn
+64.0,long_eye_closure

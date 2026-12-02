@@ -1,0 +1,6 @@
+seconds,state,p_alert,p_fatigued,p_drowsy
+45,Drowsy,0.002,0.071,0.927
+47,Drowsy,0.003,0.082,0.915
+49,Drowsy,0.002,0.064,0.934
+51,Drowsy,0.001,0.056,0.943
+53,Drowsy,0.002,0.073,0.925

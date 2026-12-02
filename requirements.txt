@@ -1,0 +1,8 @@
+numpy
+scipy
+scikit-learn
+matplotlib
+# live demo only:
+opencv-python
+mediapipe
+joblib

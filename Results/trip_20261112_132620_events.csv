@@ -1,0 +1,12 @@
+seconds,event
+37.6,microsleep
+68.0,long_eye_closure
+69.5,microsleep
+71.3,long_eye_closure
+75.3,long_eye_closure
+76.9,long_eye_closure
+90.3,long_eye_closure
+108.3,distraction
+112.0,long_eye_closure
+114.0,long_eye_closure
+128.1,long_eye_closure
